@@ -4,7 +4,7 @@ import { initials } from "./initials";
 
 describe("initials", () => {
   it("takes the first letter of the first two words", () => {
-    expect(initials("Nico Franke")).toBe("NF");
+    expect(initials("Nina Franke")).toBe("NF");
     expect(initials("ada lovelace byron")).toBe("AL");
   });
 

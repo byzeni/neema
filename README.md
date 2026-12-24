@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZerNico/neema/releases/latest">Download</a> ·
+  <a href="https://github.com/byzeni/neema/releases/latest">Download</a> ·
   <a href="#install">Install</a> ·
   <a href="#features">Features</a> ·
   <a href="CONTRIBUTING.md">Contributing</a>
@@ -51,7 +51,7 @@ approval-based or closed sign-up, groups for sharing, and usage analytics.
 
 ## Install
 
-neema is one container image, `ghcr.io/zernico/neema`. Run it however you run
+neema is one container image, `ghcr.io/byzeni/neema`. Run it however you run
 containers. It needs:
 
 - **PostgreSQL 17 with [pgvector](https://github.com/pgvector/pgvector).** The database
@@ -70,7 +70,7 @@ PostgreSQL and [SearXNG](https://github.com/searxng/searxng) for web search on o
 Write its `.env` with fresh secrets, then start it:
 
 ```sh
-git clone https://github.com/ZerNico/neema.git
+git clone https://github.com/byzeni/neema.git
 cd neema/infra/production
 cat > .env <<EOF
 PUBLIC_URL=https://chat.example.com
@@ -127,15 +127,15 @@ Everything else, from model providers to sign-in methods, is configured in the a
 
 ### Updating
 
-Pin a version tag such as `ghcr.io/zernico/neema:0.1.0` rather than following
+Pin a version tag such as `ghcr.io/byzeni/neema:0.1.0` rather than following
 `latest`. To update, change the tag and restart the container. Back up the database and
 `/data` first. Migrations run on start. What changed, including any configuration you
-need to adjust, is in the [release notes](https://github.com/ZerNico/neema/releases).
+need to adjust, is in the [release notes](https://github.com/byzeni/neema/releases).
 
 ## Desktop app
 
 Download the installer for your system from the
-[latest release](https://github.com/ZerNico/neema/releases/latest) and enter your
+[latest release](https://github.com/byzeni/neema/releases/latest) and enter your
 server's address on first launch.
 
 The installers aren't signed yet. On macOS, allow the app under **System Settings →

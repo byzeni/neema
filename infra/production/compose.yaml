@@ -13,7 +13,7 @@ name: neema
 services:
   app:
     # Pin a release (e.g. :1.2.3) rather than following latest.
-    image: ghcr.io/zernico/neema:latest
+    image: ghcr.io/byzeni/neema:latest
     restart: unless-stopped
     env_file: .env
     environment:

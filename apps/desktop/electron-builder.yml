@@ -6,7 +6,7 @@
 # which is why effect, diff and friends are devDependencies of this package.
 appId: app.neema.desktop
 productName: neema
-copyright: Copyright © Nico Franke
+copyright: Copyright © Nina Franke
 artifactName: ${productName}-${version}-${os}-${arch}.${ext}
 
 directories:
@@ -57,7 +57,7 @@ linux:
   icon: static/icons/icon.png
   category: Utility
   target: [AppImage, deb]
-  maintainer: Nico Franke <nico.franke01@gmail.com>
+  maintainer: Nina Franke <nina.franke01@gmail.com>
   synopsis: neema desktop shell
 
 publish: null
