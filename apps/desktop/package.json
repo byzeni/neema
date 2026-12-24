@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "description": "neema desktop shell",
-  "homepage": "https://github.com/ZerNico/neema",
-  "author": "Nico Franke",
+  "homepage": "https://github.com/byzeni/neema",
+  "author": "Nina Franke",
   "type": "module",
   "main": "dist/main.cjs",
   "scripts": {
